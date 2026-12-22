@@ -1,7 +1,7 @@
 <!-- The panels in ./assets are drawn by scripts/build.py from live GitHub numbers; .github/workflows/profile.yml redraws them daily. -->
 
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/hero-small.svg" /><img src="assets/hero.svg" width="100%" alt="Cedric, @Junn4423. A green-haired swordsman and his black cat under an emerald sky" /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/hero-small.svg" /><img src="assets/hero.svg" width="100%" alt="Junn, @Junn4423. A green-haired swordsman and his white goat under an emerald sky" /></picture>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/keyboard-small.svg" /><img src="assets/keyboard.svg" width="100%" alt="Contribution calendar drawn as a mechanical keyboard, with the cat asleep on it" /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/keyboard-small.svg" /><img src="assets/keyboard.svg" width="100%" alt="Contribution calendar drawn as a mechanical keyboard, with the goat asleep on it" /></picture>
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@
 <br>
 
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/ending-small.svg" /><img src="assets/ending.svg" width="100%" alt="The swordsman and the cat asleep under a cherry tree. Took a wrong turn at main." /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/ending-small.svg" /><img src="assets/ending.svg" width="100%" alt="The swordsman and the goat asleep under a cherry tree. Took a wrong turn at main." /></picture>
 </p>
 
 <!-- Keep the pjunn4423 profile-view counter intentionally. -->

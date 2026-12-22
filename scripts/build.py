@@ -111,7 +111,7 @@ def hero(small):
         + ('<rect y="560" width="640" height="100" fill="url(#d)" transform="rotate(180 320 610)"/>' if small else "")
         + text(*((32, 602) if small else (62, 312)), "SYSTEMS ENGINEER, FOUNDER OF COVASOL STUDIO", 28 if small else 25, INK, "b", 'letter-spacing="1"')
         + text(*((32, 636) if small else (62, 344)), "@Junn4423, lost since 2022", 22 if small else 17, "#BFE3C2") + fall + "</g>")
-    save("hero-small.svg" if small else "hero.svg", w, h, "Cedric, @Junn4423. A green-haired swordsman and his black cat under an emerald sky", body, css)
+    save("hero-small.svg" if small else "hero.svg", w, h, "Junn, @Junn4423. A green-haired swordsman and his white goat under an emerald sky", body, css)
 
 
 def wanted(data, days, today, small):
@@ -126,7 +126,7 @@ def wanted(data, days, today, small):
         + f'<rect x="30" y="90" width="300" height="236" fill="{DARK}"/>'
         + f'<svg x="33" y="93" width="294" height="230" viewBox="0 0 300 235">{image("wanted.webp", 0, 0, 300, 300)}</svg>'
         + text(180, 349, "CODING OR ASLEEP", 21, DARK, "b", 'text-anchor="middle" letter-spacing="4"')
-        + text(180, 403, "CEDRIC", 58, DARK, "b", 'text-anchor="middle" letter-spacing="6"')
+        + text(180, 403, "JUNN", 58, DARK, "b", 'text-anchor="middle" letter-spacing="6"')
         + text(180, 449, f"{data['all'] * 1000:,}", 44, DARK, "b", 'text-anchor="middle" letter-spacing="2"'))
     peak = max(data["hours"]) or 1
     top = data["hours"].index(peak)
@@ -184,7 +184,7 @@ def keyboard(data, days, small):
     left, top = (w - pitch * len(weeks)) / 2, 312 if small else 232
     lip = top - 66
     css = "@keyframes glow{50%{opacity:.62}}" + "".join(f".c{i}{{animation:glow 4.5s ease-in-out {i * .09:.2f}s infinite}}" for i in range(len(weeks)))
-    css += "@keyframes tail{50%{transform:translateY(-3px)}}.cat{animation:tail 4s ease-in-out infinite}"
+    css += "@keyframes nap{50%{transform:translateY(-3px)}}.goat{animation:nap 4s ease-in-out infinite}"
     board = (f'<rect x="{left - 26:.0f}" y="{lip}" width="{pitch * len(weeks) + 52:.0f}" height="{pitch * 7 + 116:.0f}" rx="20" fill="#C6CDDD"/>'
              f'<rect x="{left - 22:.0f}" y="{lip}" width="{pitch * len(weeks) + 44:.0f}" height="{pitch * 7 + 106:.0f}" rx="17" fill="#EEF2EE"/>'
              f'<rect x="{left - 8:.0f}" y="{top - 9}" width="{pitch * len(weeks) + 13:.0f}" height="{pitch * 7 + 15:.0f}" rx="8" fill="#050906"/>')
@@ -210,10 +210,10 @@ def keyboard(data, days, small):
         f'<rect x="{x + size * 2.9 + i * (size + 5):.0f}" y="{y - size * .85:.0f}" width="{size}" height="{size}" rx="3" fill="{c}"/>' for i, c in enumerate(KEYS)) + text(f"{x + size * 3.2 + 5 * (size + 5):.0f}", y, "more", size, MUTE)
     if small:
         body = heading(34, 74, "KEYBOARD AFTER DARK", 54) + text(34, 128, "The last 26 weeks. One key is one day,", 21, MUTE) + text(34, 156, "blossoms are the 5 busiest of the year.", 21, MUTE)
-        body += board + f'<g class="cat">{image("cat.webp", 326, lip - 66, 286, 122)}</g>' + legend(34, 566, 21)
+        body += board + f'<g class="goat">{image("goat.webp", 326, lip - 80, 286, 111)}</g>' + legend(34, 566, 21)
         return save("keyboard-small.svg", w, h, f"{data['year']:,} contributions in 12 months, one key per day", body, css)
     body = heading(46, 78, "KEYBOARD AFTER DARK") + text(46, 126, f"{data['year']:,} contributions in 12 months. One key is one day, blossoms the 5 busiest.", 16, MUTE)
-    body += board + f'<g class="cat">{image("cat.webp", 846, lip - 69, 300, 128)}</g>' + legend(948, 464, 15)
+    body += board + f'<g class="goat">{image("goat.webp", 846, lip - 84, 300, 117)}</g>' + legend(948, 464, 15)
     save("keyboard.svg", w, h, f"{data['year']:,} contributions in 12 months, one key per day", body, css)
 
 
@@ -337,7 +337,7 @@ def ending(small):
             + (image("nap.webp", 0, 0, 1440, 480) if small else image("nap.webp", 0, 0, 1200, 400))
             + text(x, y, "TOOK A WRONG TURN AT MAIN.", size, INK, "b", 'text-anchor="middle" letter-spacing="1"')
             + text(x, y + 36, "If it works on my machine, ship the machine.", sub, "#CDE9CF", "m", 'text-anchor="middle"') + fall + "</g>")
-    save("ending-small.svg" if small else "ending.svg", w, h, "The swordsman and the cat asleep under a cherry tree. Took a wrong turn at main.", body, css)
+    save("ending-small.svg" if small else "ending.svg", w, h, "The swordsman and the goat asleep under a cherry tree. Took a wrong turn at main.", body, css)
 
 
 def main():
